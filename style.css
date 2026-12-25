@@ -1,0 +1,190 @@
+/* ===== General ===== */
+body {
+font-family: Georgia, "Times New Roman", serif;
+margin: 0;
+background: #faf7fc;
+color: #2b2138;
+line-height: 1.6;
+}
+
+
+a {
+color: #5b3796;
+}
+
+
+/* ===== Header ===== */
+header {
+background: #e6dcf7;
+padding: 12px 24px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+border-bottom: 4px solid #6b46a8;
+}
+
+
+nav a {
+font-weight: bold;
+font-size: 18px;
+margin-left: 16px;
+text-decoration: none;
+color: #3d2366;
+}
+
+
+nav a:hover {
+text-decoration: underline;
+}
+
+
+/* ===== Main content ===== */
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 24px;
+}
+
+
+h1 {
+font-size: 36px;
+color: #3d2366;
+}
+
+
+h2 {
+font-size: 26px;
+color: #3d2366;
+border-bottom: 2px solid #d2bff0;
+padding-bottom: 4px;
+}
+
+
+/* ===== Menu table ===== */
+table {
+width: 100%;
+border-collapse: collapse;
+background: #fcfaff;
+}
+
+
+th, td {
+border: 1px solid #dfd3f2;
+padding: 10px;
+text-align: left;
+vertical-align: middle;
+}
+
+
+th {
+background: #5b3796;
+color: #faf7fc;
+}
+
+
+tbody tr:hover {
+background: #f3ecfc;
+}
+
+
+table img {
+border-radius: 8px;
+display: block;
+}
+
+
+/* ===== Login form ===== */
+label {
+display: block;
+font-weight: bold;
+margin-top: 14px;
+color: #3d2366;
+}
+
+
+input {
+width: 100%;
+max-width: 350px;
+padding: 10px;
+font-size: 16px;
+border: 2px solid #7c56bd;
+border-radius: 4px;
+background: #fcfaff;
+color: #2b2138;
+}
+
+
+button {
+margin-top: 20px;
+padding: 12px 32px;
+font-size: 18px;
+font-weight: bold;
+background: #5b3796;
+color: #faf7fc;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+}
+
+
+button:hover {
+background: #432475;
+}
+
+
+/* ===== Login Card ===== */
+.login-card {
+max-width: 420px;
+margin: 40px auto;
+padding: 28px 32px;
+background: #fcfaff;
+border: 1px solid #dfd3f2;
+border-radius: 12px;
+box-shadow: 0 10px 28px rgba(75, 44, 122, 0.09);
+}
+
+
+.login-card h1 {
+margin-top: 0;
+margin-bottom: 20px;
+font-size: 28px;
+}
+
+
+.login-card input {
+max-width: 100%;
+box-sizing: border-box;
+transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+
+.login-card input:focus {
+outline: none;
+border-color: #5b3796;
+box-shadow: 0 0 0 3px rgba(124, 86, 189, 0.18);
+}
+
+
+.login-card button {
+width: 100%;
+transition: background 0.2s, transform 0.1s;
+}
+
+
+.login-card button:active {
+transform: scale(0.99);
+}
+
+
+/* ===== Footer ===== */
+footer {
+background: #e6dcf7;
+padding: 16px 24px;
+text-align: center;
+border-top: 4px solid #6b46a8;
+}
+
+
+footer a {
+margin: 0 6px;
+}
